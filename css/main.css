@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+
+}
+body{
+    font-family: "Alegreya Sans", sans-serif;
+}
+.clr{
+    clear: both;
+}
+h1,h2,h3,h4{
+
+}
+#home{
+    background-image: url("../images/drew-coffman-1872.jpg");
+    height: 100vh;
+    background-size: 100% 100%;
+    color: white;
+  font-weight: 400;
+  padding-bottom: 100px;
+}
+#home .container{
+    width: 90%;
+    margin: auto;
+}
+#home .navbar{
+    font-weight: 500;
+}
+#home .navbar .nav-logo{
+    width:13% ;
+float: left;
+margin-top: 15px;
+}
+#home .navbar .nav-logo img{
+    width: 100%;
+}
+#home .navbar .nav-contat{
+    /* background-color: red; */
+}
+
+#home .navbar .nav-contat ul{
+/* display: inline-block; */
+float: right;
+}
+#home .navbar .nav-contat ul li{
+    display: inline-block;
+    padding:  35 20px;
+}
+#home .home-contct{
+    /* background-color: red; */
+  text-align: center;
+  padding-top: 150px;
+}
+#home .home-contct h1{
+    font-size: 76px;
+    /* padding-block: 20px; */
+}
+#home .home-contct p{
+    font-size: 24px;
+    padding-block: 25px;
+}
+#home .home-contct .btn1 , #home .home-contct .btn2{
+    color: #fff;
+    padding: 22px 30px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+#home .home-contct .btn1{
+    background-color: #94775C;
+        border: 0px solid #77513E;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+ #home .home-contct .btn2{
+    background-color: transparent;
+            border: 2px solid #fff;
+}
+#about{
+    margin: 40px auto;
+    width: 90%;
+}
+#about .about-img{
+    background-color: red;
+    width: 45%;
+    /* float: left; */
+    display: inline-block;
+}
+#about .about-img img{
+    width: 100%;
+}
+#about .about-details{
+        width:50%;
+  /* float: right; */
+  display: inline-block;
+  vertical-align: top;
+ margin-left: 30px;
+}
+#about .about-details h2{
+    padding-block: 20px;
+    font-size: 28px;
+    font-weight: 400;
+}
+#about .about-details p{
+    padding-bottom: 20px;
+    color: #7C6894;
+    font-size: 17px;
+    line-height: 30px;
+}
+#ourLoction{
+    background-color: #f8f8f8;
+    /* width: 90%; */
+    margin: 50px auto;
+    padding: 60px;
+}
+#ourLoction .our-detail{
+    width: 45%;
+    float: left;
+    /* padding-block: 40px; */
+    margin: 30px;
+}
+#ourLoction .our-detail h2{
+    padding-bottom: 20px;
+        font-size: 32px;
+    font-weight: 300;
+margin-top: 50px;
+}
+#ourLoction .our-detail p{
+    padding-block: 15px;
+    line-height: 30px;
+    color: #686D76;
+}
+#ourLoction .our-img{
+    width: 45%;
+    float: right;
+}
+#ourLoction .our-img img{
+    width: 100%;
+}
+#ourBaking{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    /* background-color: red; */
+    padding-block: 50px;
+}
+#ourBaking h2{
+    padding-bottom: 30px;
+}
+#ourBaking p{
+    padding-bottom: 50px;
+}
+#ourBaking .bakingsGroups{
+    width: 30%;
+    float: left;
+    margin-left: 20px;
+    /* background-color: blue; */
+}
+#ourBaking .bakingsGroups h4{
+   padding-block: 22px;
+   font-size: 22px;
+}
+#ourBaking .bakingsGroups p{
+   line-height: 30px;
+       color: #686D76;
+
+}
+#ourBaking .bakingsGroups img{
+    width: 100%;
+}
+#ourLocation{
+    margin: auto;
+ background-color: #f8f8f8;
+ padding-block: 70px;
+}
+#ourLocation .loc-details{
+    width: 40%;
+    float: left;
+    margin-left: 50px;
+    padding: 40px;
+}
+#ourLocation .loc-details h2{
+    padding-block: 20px;
+}
+#ourLocation .loc-details p{
+    line-height: 30px;
+           color: #686D76;
+font-size: 17px;
+}
+#ourLocation .loc-details .icons{
+    padding-block: 20px;
+}
+#ourLocation .loc-details ul li{
+    padding-block: 10px;
+           color: #686D76;
+font-size: 17px;
+}
+#ourLocation .loc-pic{
+    width: 40%;
+    float: right;
+}
+#blog{
+    margin: auto;
+    background-color: #403d38;
+    padding-block: 30px;
+}
+#blog .blog-det{
+    width: 20%;
+    float: left;
+    margin-left: 25px;
+    /* background-color: red; */
+    padding-block: 30px;
+}
+#blog .blog-det p{
+    padding-block: 20px;
+    line-height: 25px;
+}
+#blog .blog-det h3{
+    /* text-align: center; */
+    margin-left: 40px;
+}
+#blog .blog-det ul li{
+    padding-block: 15px;
+    list-style: none;
+    border-bottom: 1px rgb(255 255 255 / 5%) solid;
+}
+/* #blog .blog-det .bordder{
+    width: 200px;
+    height: 0.8px;
+    background-color: #7C6894;
+} */
+.footer{
+    background-color: #353330;
+    padding-block: 80px;
+ }
+ .footer .foot-det{
+    text-align: center; 
+  }
+   .footer .foot-det span{
+    display: block;
+    text-align: center;
+    padding-top: 15px;
+   }
